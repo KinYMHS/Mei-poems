@@ -48,6 +48,9 @@ html.still .bird .wag{animation:none}
 <script>
 const wiki="https://zh.wikisource.org/zh-hant/", many="https://www.city.tagajo.miyagi.jp/gikai/shise/shigikai/shikumi/seimu/documents/02koumeitou.pdf#page=24", korean="https://corpus.academy/works/maehwasa";
 const poems=[
+["中文","南北朝","贈范曄詩","陸凱","折花逢驛使，寄與隴頭人。\n江南無所有，聊贈一枝春。","","維基文庫〈贈范曄詩〉（折花本，「花」一作「梅」）","https://zh.wikisource.org/zh-hant/贈范曄詩"],
+["中文","五代十國","梅花・其二","李煜","失卻煙花主，東君自不知。\n清香更何用，猶發去年枝。","","《全唐詩》卷八（維基文庫〈梅花（李煜）〉）","https://zh.wikisource.org/zh-hant/梅花_(李煜)"],
+["中文","南朝陳","雪裏梅花","陰鏗","春近寒雖轉，梅舒雪尚飄。\n從風還共落，照日不俱消。\n葉開隨足影，花多助重條。\n今來漸異昨，向晚判勝朝。","","《欽定古今圖書集成》草木典卷二百零八（維基文庫，今來本）","https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/草木典/第208卷"],
 ["中文","唐","庭梅咏","張九齡","芳意何能早，孤榮亦自危。\n更憐花蔕弱，不受歲寒移。\n朔雪那相妬，陰風已屢吹。\n馨香雖尚爾，飄蕩復誰知。","","《廣羣芳譜》卷二十三","https://zh.wikisource.org/wiki/廣羣芳譜/卷023"],
 ["中文","北宋","詠梅","王安石","頗怪梅花不肯開，豈知有意待春來。\n燈前玉面披香出，雪後春容取勝回。\n觸撥清詩成走筆，淋漓紅袖趣傳杯。\n望塵俗眼那知此，只買夭桃艷杏栽。","","《王臨川集》〈詠梅〉","https://zh.wikisource.org/wiki/詠梅"],
 ["中文","清","詠梅","言忠貞","偶見村梅放一枝，憐花寂寞笑花癡。\n孤山空嫁林和靖，冷月清霜只自知。","","《晚晴簃詩匯》卷一百八十八・言忠貞","https://zh.wikisource.org/wiki/晚晴簃詩匯/卷一百八十八#言忠貞"],
@@ -94,7 +97,7 @@ const poems=[
 ["英文","美國・1921","The Widow’s Lament in Springtime｜寡婦的春日哀歌（節選）","William Carlos Williams","Thirtyfive years\nI lived with my husband.\nThe plumtree is white today\nwith masses of flowers.","我和丈夫一起生活了\n三十五年。\n今天，李樹一片雪白，\n枝上開滿了一簇簇花。","Academy of American Poets，第 7 至 10 行。原文 plumtree 未指明樹種，此處譯為李樹，供相近花意象對讀。","https://poets.org/poem/widows-lament-springtime/print"]
 ];
 const $=id=>document.getElementById(id), languages=["全部","中文","日文","韓文","英文"], codes={中文:"zh-Hant",日文:"ja",韓文:"ko",英文:"en"};
-const eraOrder = ["先秦","秦","西漢","東漢","三國","西晉","東晉","南朝宋","南朝齊","南朝梁","南朝陳","北周","隋","唐","五代十國","北宋","南宋","元","明","清","現代詩"];
+const eraOrder = ["先秦","秦","西漢","東漢","三國","西晉","東晉","南北朝","南朝宋","南朝齊","南朝梁","南朝陳","北周","隋","唐","五代十國","北宋","南宋","元","明","清","現代詩"];
 function eraRank(era) {
   const rank = eraOrder.indexOf(era);
   return rank < 0 ? eraOrder.length : rank;
