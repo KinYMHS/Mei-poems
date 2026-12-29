@@ -48,6 +48,18 @@ html.still .bird .wag{animation:none}
 <script>
 const wiki="https://zh.wikisource.org/zh-hant/", many="https://www.city.tagajo.miyagi.jp/gikai/shise/shigikai/shikumi/seimu/documents/02koumeitou.pdf#page=24", korean="https://corpus.academy/works/maehwasa";
 const poems=[
+["中文","唐","梅溪","張籍","自愛新梅好，行尋一徑斜。\n不教人掃石，恐損落來花。","","《張司業集》卷六（四庫全書本，維基文庫）","https://zh.wikisource.org/wiki/張司業集_(四庫全書本)/卷6"],
+["中文","北宋","梅花二首・其一","蘇軾","春來幽谷水潺潺，的皪梅花草棘間。\n一夜東風吹石裂，半隨飛雪渡關山。","","《東坡全集》〈梅花二首〉","https://zh.wikisource.org/zh-hant/梅花二首"],
+["中文","金","詠梅","李俊民","未報江南信，先開雪裏村。\n要看花上月，立馬待黃昏。","","《欽定古今圖書集成》草木典卷二百零九","https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/草木典/第209卷"],
+["中文","元","白梅","王冕","冰雪林中著此身，不同桃李混芳塵。\n忽然一夜清香發，散作乾坤萬里春。","","《全元詩》〈白梅〉","https://zh.wikisource.org/zh-hant/白梅"],
+["中文","兩宋之交","梅花兩絕句・其一","陳與義","客行滿山雪，香處是梅花。\n丁寧明月夜，認取影橫斜。","","《簡齋詩集》卷十二（維基文庫，認取本）","https://zh.wikisource.org/zh/簡齋詩集/12#梅花兩絕句"],
+["中文","南宋","梅為雪所禁","范成大","凍蕊粘枝瘦欲乾，新年猶未有春看。\n雪花祇欲欺紅紫，不道梅花也怕寒。","","《欽定古今圖書集成》草木典卷二百零九（維基文庫；又題〈北城為雪所厄〉）","https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/草木典/第209卷"],
+["中文","唐","梅","李嶠","大庾歛寒光，南枝獨早芳。\n雪含朝暝色，風引去來香。\n妝面回青鏡，歌塵起畫梁。\n若能遙止渴，何暇泛瓊漿。","","《全唐詩》卷六十（維基文庫；又題〈詠梅〉）","https://zh.wikisource.org/zh-hant/梅_(李嶠)"],
+["中文","唐","和常州崔使君詠後庭梅二首・其一","孫逖","聞唱梅花落，江南春意深。\n更傳千里外，來入越人吟。\n弱幹紅妝倚，繁香翠羽尋。\n庭中自公日，歌舞向芳陰。","","《全唐詩》卷一百一十八","https://zh.wikisource.org/zh-hant/全唐詩/卷118#和常州崔使君詠後庭梅二首"],
+["中文","南宋","偕兄侍屏翁探梅屏山分得空字","戴昺","踏破登山屐，來尋傍水叢。\n眼明千樹底，春入數花中。\n格瘦詩難冩，香寒酒易空。\n狂歌歸秉燭，驚怪走兒童。","","《東野農歌集》卷三（四庫全書本，維基文庫；又題〈探梅〉）","https://zh.wikisource.org/zh-hant/東野農歌集_(四庫全書本)/卷3"],
+["中文","元","早梅","趙次誠","江南冬十二月，溪上梅三兩花。\n載取小舟香影，月明自棹回家。","","《列朝詩集》甲集前編卷十一（識典古籍）","https://www.shidianguji.com/zh/book/NGJ892411999022268223371/chapter/1low8vkwzqo82"],
+["中文","元","立春賞紅梅","元淮","昨夜東風轉斗杓，陌頭楊柳雪纔消。\n曉來一樹如繁杏，開向孤村隔小橋。\n應是花工嫌粉瘦，故將顏色助花嬌。\n青枝綠葉何須辨，萬卉叢中奪錦標。","","《欽定古今圖書集成》草木典卷二百十（維基文庫；又題〈立春日賞紅梅之作〉）","https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/草木典/第210卷"],
+["中文","元","謝書巢惠梅花","虞集","巢翁遠送梅花樹，正在東風四日前。\n紅萼無言餘舊雪，白頭相見又新年。\n喜從嘉樹來江雨，憶共香秔上海船。\n春夜不眠賓客醉，只留孤鶴伴清妍。","","《佩文齋咏物詩選》七言律（識典古籍）","https://www.shidianguji.com/zh/book/HY1010/chapter/1kvmaykfgvpr6"],
 ["中文","南北朝","贈范曄詩","陸凱","折花逢驛使，寄與隴頭人。\n江南無所有，聊贈一枝春。","","維基文庫〈贈范曄詩〉（折花本，「花」一作「梅」）","https://zh.wikisource.org/zh-hant/贈范曄詩"],
 ["中文","五代十國","梅花・其二","李煜","失卻煙花主，東君自不知。\n清香更何用，猶發去年枝。","","《全唐詩》卷八（維基文庫〈梅花（李煜）〉）","https://zh.wikisource.org/zh-hant/梅花_(李煜)"],
 ["中文","南朝陳","雪裏梅花","陰鏗","春近寒雖轉，梅舒雪尚飄。\n從風還共落，照日不俱消。\n葉開隨足影，花多助重條。\n今來漸異昨，向晚判勝朝。","","《欽定古今圖書集成》草木典卷二百零八（維基文庫，今來本）","https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/草木典/第208卷"],
@@ -97,7 +109,7 @@ const poems=[
 ["英文","美國・1921","The Widow’s Lament in Springtime｜寡婦的春日哀歌（節選）","William Carlos Williams","Thirtyfive years\nI lived with my husband.\nThe plumtree is white today\nwith masses of flowers.","我和丈夫一起生活了\n三十五年。\n今天，李樹一片雪白，\n枝上開滿了一簇簇花。","Academy of American Poets，第 7 至 10 行。原文 plumtree 未指明樹種，此處譯為李樹，供相近花意象對讀。","https://poets.org/poem/widows-lament-springtime/print"]
 ];
 const $=id=>document.getElementById(id), languages=["全部","中文","日文","韓文","英文"], codes={中文:"zh-Hant",日文:"ja",韓文:"ko",英文:"en"};
-const eraOrder = ["先秦","秦","西漢","東漢","三國","西晉","東晉","南北朝","南朝宋","南朝齊","南朝梁","南朝陳","北周","隋","唐","五代十國","北宋","南宋","元","明","清","現代詩"];
+const eraOrder = ["先秦","秦","西漢","東漢","三國","西晉","東晉","南北朝","南朝宋","南朝齊","南朝梁","南朝陳","北周","隋","唐","五代十國","北宋","金","兩宋之交","南宋","元","明","清","現代詩"];
 function eraRank(era) {
   const rank = eraOrder.indexOf(era);
   return rank < 0 ? eraOrder.length : rank;
